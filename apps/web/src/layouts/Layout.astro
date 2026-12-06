@@ -136,6 +136,10 @@ const webAnalyticsToken = import.meta.env.PUBLIC_CF_WEB_ANALYTICS_TOKEN ?? '';
     }
   </head>
   <body class="flex min-h-screen flex-col font-sans">
+    <div role="alert" class="bg-yellow-300 px-4 py-2 text-center text-sm font-medium text-neutral-950">
+      mcify is deprecated and no longer maintained. Use the official
+      <a class="underline" href="https://github.com/modelcontextprotocol/typescript-sdk">MCP TypeScript SDK</a> instead.
+    </div>
     <slot />
   </body>
 </html>

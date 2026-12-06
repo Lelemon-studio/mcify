@@ -1,3 +1,6 @@
+> [!WARNING]
+> **mcify is deprecated and no longer maintained.** Use the official [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) instead. This repository is archived and the `@mcify/*` packages are deprecated on npm.
+
 <div align="center">
 
 # mcify

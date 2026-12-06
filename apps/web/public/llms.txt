@@ -1,5 +1,7 @@
 # mcify
 
+**DEPRECATED:** mcify is no longer maintained. Do not use it for new projects; use the official MCP TypeScript SDK (https://github.com/modelcontextprotocol/typescript-sdk).
+
 > Open-source TypeScript framework to expose your API as a Model Context Protocol (MCP) server. CLI-first, type-safe (Zod end-to-end), deployable to Cloudflare Workers, Vercel Edge, Fly.io, Railway, Bun, Node, or Docker. Built for developers using AI agents (Claude, Cursor, custom). Apache 2.0. Maintained by Lelemon Studio.
 
 ## What it is
